@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: divine-empire
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: divine-empire
+  template:
+    metadata:
+      labels:
+        app: divine-empire
+    spec:
+      containers:
+      - name: divine-empire
+        image: yourrepo/divine-empire:latest
+        ports:
+        - containerPort: 8000
+        env:
+        - name: COSMIC_FREQ
+          value: "888.0"

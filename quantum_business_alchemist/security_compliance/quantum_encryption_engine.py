@@ -1,0 +1,2 @@
+# reference to core quantum encryption
+from cosmic_core_framework.quantum_encryption_engine import QuantumEncryptionEngine

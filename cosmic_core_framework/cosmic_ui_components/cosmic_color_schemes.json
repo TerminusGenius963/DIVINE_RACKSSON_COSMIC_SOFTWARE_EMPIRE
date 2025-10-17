@@ -1,0 +1,17 @@
+{
+  "default": {
+    "primary": "#0B3D91",
+    "accent": "#FFD700",
+    "background": "#F8F4E3"
+  },
+  "earth": {
+    "primary": "#2E7D32",
+    "accent": "#FFB74D",
+    "background": "#FBF7EF"
+  },
+  "cosmic": {
+    "primary": "#3F51B5",
+    "accent": "#00BCD4",
+    "background": "#0A0F1C"
+  }
+}

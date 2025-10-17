@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+numpy
+scipy
+torch
+transformers
+psycopg2-binary
+sqlalchemy
+pymongo
+cryptography
+pycryptodome
+requests
+python-dotenv
+python-jose
+python-multipart

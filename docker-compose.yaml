@@ -1,0 +1,31 @@
+version: '3.8'
+services:
+  gateway:
+    build: .
+    image: divine-empire-gateway:latest
+    container_name: divine_gateway
+    ports:
+      - '8000:8000'
+    depends_on:
+      - postgres
+      - mongo
+
+  postgres:
+    image: postgres:14
+    environment:
+      POSTGRES_USER: divine
+      POSTGRES_PASSWORD: divinepass
+      POSTGRES_DB: divine_db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:6
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongodata:/data/db
+
+volumes:
+  pgdata:
+  mongodata:
