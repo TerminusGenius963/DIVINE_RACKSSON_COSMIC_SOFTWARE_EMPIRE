@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+echo "Placeholder gradlew — generate real wrapper with: gradle wrapper --gradle-version 8.4"
+exit 0
